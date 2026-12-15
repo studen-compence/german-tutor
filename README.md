@@ -5,11 +5,17 @@ An interactive, AI-powered German language learning web application built with N
 ✨ Key Features
 
 • 🎙️ Interactive Voice & Text Chat: Speak naturally in German (de-DE) using the browser's built-in Web Speech API with Auto-listen mode for hands-free conversation, or type your messages manually.
+
 • 🔊 Adaptive German Text-to-Speech: Listens back to the tutor's responses with automatic playback speed adjustment based on your level (0.72× for A1 up to 1.0× for B2) and a replay button on every message.
+
 • 📝 Instant Grammar & Tip Cards: Every message you send is analyzed for grammar, articles (der / die / das), prepositions, and word order—displaying clear wrong → right corrections and more natural native phrasing.
+
 • 🌐 Bilingual Feedback (English & Arabic): Toggle explanation languages seamlessly between English and Arabic (with automatic right-to-left layout support).
+
 • 📖 Instant Word Lookup: Tap any German word in the chat to inspect its translation, grammatical article, and plural form.
+
 • 🗂️ Personal Review List: Bookmark mistakes and new vocabulary into a local practice deck (localStorage) featuring a blur-to-reveal flashcard mode.
+
 • 🎭 Roleplay Scenarios & CEFR Levels: Practice tailored conversations across A1, A2, B1, and B2 levels with preset scenarios (Café, Job Interview / Ausbildung, Doctor's Visit, Daily Small Talk) or define your own custom scenario.
 
 🛠️ Tech Stack
