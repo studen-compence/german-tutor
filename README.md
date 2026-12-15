@@ -1,7 +1,5 @@
 # Gespräch – German voice tutor
 
-🇩🇪 German Tutor AI
-
 An interactive, AI-powered German language learning web application built with Next.js 14 and Google Gemini. Designed to simulate real-life conversations, provide instant bilingual grammar feedback, and help learners progress smoothly from A1 to B2.
 
 ✨ Key Features
@@ -64,11 +62,6 @@ Open http://localhost:3000 in Microsoft Edge or Google Chrome (recommended for b
 2. Import the project into Vercel.
 3. Add the environment variables (LLM_PROVIDER, GEMINI_API_KEY, GEMINI_MODEL) in the Vercel project settings.
 4. Click Deploy to generate a shareable live URL for learners.
-
-📁 Project Structure
-
-Afficher le code
-Télécharger le diagramme au format SVG
 
 📄 License
 
