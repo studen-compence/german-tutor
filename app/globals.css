@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-paper text-ink font-body antialiased;
+}
+
+/* Microphone: expanding rings while listening */
+@keyframes ring {
+  0% { transform: scale(1); opacity: 0.55; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+.mic-ring { animation: ring 1.6s ease-out infinite; }
+.mic-ring.delay { animation-delay: 0.8s; }
+
+@keyframes bounce-dot {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-4px); opacity: 1; }
+}
+.dot { animation: bounce-dot 1.2s infinite; }
+.dot:nth-child(2) { animation-delay: 0.15s; }
+.dot:nth-child(3) { animation-delay: 0.3s; }
+
+/* Clickable German words */
+.word { cursor: pointer; border-radius: 3px; }
+.word:hover, .word:focus-visible {
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
+  outline: none;
+}
+
+@keyframes sheet-up {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.sheet-in { animation: sheet-up 0.22s ease-out; }
+
+:focus-visible { outline: 2px solid #26335F; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mic-ring, .dot, .sheet-in { animation: none; }
+}
